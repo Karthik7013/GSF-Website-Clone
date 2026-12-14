@@ -24,7 +24,9 @@ ul {
 
 .bg-img {
     height: 750px;
+    width: 100%;
     max-width: 1536px;
+    margin-inline: auto;
     background-image: url(../images/hero.png);
     background-repeat: no-repeat;
     background-position: center;
@@ -45,14 +47,15 @@ a {
 
 
 body {
-    min-width: 1536px;
+    min-width: 0;
     overflow-x: hidden;
     /* background-color: rgba(0, 0, 0, 0.8); */
 
 }
 
 .w-1536 {
-    min-width: 1536px;
+    width: 100%;
+    max-width: 1536px;
 }
 
 
@@ -661,13 +664,633 @@ nav {
 }
 
 .next {
-    top: 320px;
-    left: -100px;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
 }
 
 .prev {
-    top: 320px;
-    right: -100px;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
 }
 
 .prev:hover {}
+
+
+/* Responsive layout follows Tailwind's default sm, md, lg, and xl breakpoints. */
+main {
+    width: 100%;
+    margin-inline: auto;
+}
+
+.site-nav {
+    left: 50%;
+    transform: translateX(-50%);
+    padding-inline: clamp(24px, 11vw, 160px);
+}
+
+.site-nav > .nav-items {
+    display: flex;
+}
+
+.menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    padding: 9px;
+    border: 1px solid #fecd03;
+    border-radius: 4px;
+    background: transparent;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    height: 2px;
+    margin: 4px 0;
+    background: #fecd03;
+}
+
+.test {
+    width: 100%;
+    padding: 0 24px;
+}
+
+.a1-ngo img:first-child {
+    width: min(543px, 100%);
+}
+
+.a1-ngo {
+    gap: 28px;
+}
+
+.a1-ngo img:last-child {
+    width: min(301px, 100%);
+}
+
+.intro-copy {
+    width: min(80%, 920px);
+    margin: 3em auto;
+    font-family: Roboto, sans-serif;
+    font-weight: 300;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.intro-copy p {
+    width: min(75%, 760px);
+    margin: auto;
+}
+
+.intro-copy-secondary {
+    margin-top: 2em;
+}
+
+.ngo-services {
+    width: min(700px, 90%);
+    margin-top: 1.8em;
+}
+
+.ngo-services img {
+    display: block;
+}
+
+.ngo-services p {
+    top: 50%;
+    left: 50%;
+    width: max-content;
+    max-width: 90%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.social {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+    margin: 8rem auto 0;
+    padding: 3rem 1rem;
+    background-color: #191919;
+}
+
+.carousel {
+    position: relative;
+    top: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    width: min(100%, 1200px);
+    min-height: 0;
+    margin: 0 auto;
+}
+
+.hero-banner > .flx {
+    gap: 16px;
+}
+
+.connect {
+    gap: 16px;
+}
+
+.card {
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    height: auto;
+}
+
+.card-img > img:first-child {
+    width: 100%;
+    aspect-ratio: 1.2;
+    object-fit: cover;
+}
+
+.card-body p {
+    width: calc(100% - 24px);
+    max-width: 338px;
+}
+
+.gallery {
+    position: relative;
+    top: auto;
+    width: min(100%, 1200px);
+    margin: 0 auto;
+    border-radius: 10px;
+    background-color: rgb(247, 247, 247);
+    gap: 16px;
+}
+
+.gllery-title {
+    width: min(650px, 100%);
+}
+
+.gllery-title img:first-child {
+    display: block;
+}
+
+.gllery-title img:last-child {
+    top: 50%;
+    left: 50%;
+    width: min(300px, 55%);
+    transform: translate(-50%, -50%);
+}
+
+.photo-frame {
+    width: 100% !important;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.photo {
+    flex: 1 1 220px;
+    min-width: 0;
+}
+
+.photo img {
+    width: min(276px, 100%);
+    height: auto;
+    aspect-ratio: 276 / 206;
+    object-fit: cover;
+}
+
+.contact-section {
+    width: 100%;
+    margin: 3rem auto 1.75em;
+}
+
+.contact-title {
+    width: min(90%, 900px);
+    margin: 0 auto 3.2em;
+}
+
+.contact-title img:first-child {
+    width: min(500px, 75%);
+    margin: auto;
+}
+
+.contact-title img:last-child {
+    top: 20px;
+    left: 50%;
+    width: min(550px, 75%);
+    transform: translateX(-50%);
+}
+
+.contact-section > .flx {
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 0 16px;
+}
+
+.stories-section {
+    width: 100%;
+    background-color: #191919;
+}
+
+.stories-inner {
+    width: min(80%, 1200px);
+    margin: auto;
+}
+
+.img-stories img {
+    width: min(400px, 100%);
+    margin-bottom: 1.75em;
+}
+
+.story-group {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.poster > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.poster-name {
+    max-width: 100%;
+    gap: 16px;
+}
+
+.poster-name > img {
+    max-width: calc(100% - 71px);
+}
+
+.donate-banner {
+    width: 100%;
+    background-color: #191919;
+    text-transform: uppercase;
+}
+
+.donate-banner-bg {
+    width: 100%;
+    min-height: 144px;
+    object-fit: cover;
+}
+
+.donate-banner-content {
+    top: 50%;
+    left: 50%;
+    width: min(80%, 1200px);
+    gap: 24px;
+    transform: translate(-50%, -50%);
+}
+
+.donate-banner-title {
+    width: min(820px, 68%);
+}
+
+.donate-banner-button {
+    flex: 0 0 28%;
+    min-height: 50px;
+    background-color: #fecd03;
+    font-family: Montserrat, sans-serif;
+    text-align: center;
+}
+
+.footer-nav-wrap {
+    width: 80%;
+}
+
+.footer-contact {
+    width: min(90%, 900px);
+    min-height: 93px;
+    justify-content: center;
+    gap: 16px;
+}
+
+.footer-contact .cd {
+    flex: 1 1 200px;
+    width: auto;
+}
+
+.contact {
+    gap: 16px;
+}
+
+@media (max-width: 1279px) {
+    .site-nav {
+        padding-inline: 32px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .site-nav > .nav-items {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: 0;
+        display: none;
+        height: auto;
+        padding: 1.25rem 2rem;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1.25rem;
+        background-color: rgba(0, 0, 0, 0.96);
+    }
+
+    .site-nav.menu-open .nav-items {
+        display: flex;
+    }
+
+    .nav-items ul {
+        height: auto;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+    }
+
+    .nav-items li {
+        padding: 0.35rem 0;
+    }
+
+    .nav-items .donate-now {
+        width: fit-content;
+        min-height: 40px;
+        margin-left: 0;
+    }
+
+    .hero-banner {
+        width: 100%;
+        padding-right: 24px;
+    }
+
+    .hero-banner .cultivating-text,
+    .hero-banner .connect {
+        padding-left: 24px !important;
+    }
+
+    .two img {
+        width: min(500px, 100%);
+    }
+
+    .btn {
+        padding: 1em 2em;
+    }
+
+    .carousel {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: min(100%, 800px);
+    }
+
+    .carousel .card:last-of-type {
+        grid-column: 1 / -1;
+        width: min(100%, calc(50% - 8px));
+        justify-self: center;
+    }
+
+    .next,
+    .prev {
+        display: none;
+    }
+
+    .gallery {
+        width: min(100%, 900px);
+    }
+
+    .gallery .photo-frame {
+        gap: 12px;
+    }
+
+    .stories-inner {
+        width: 100%;
+    }
+
+    .donate-banner-content {
+        width: 90%;
+    }
+
+    .footer-nav-wrap {
+        width: 90%;
+    }
+
+    .contact {
+        flex-wrap: wrap;
+        row-gap: 12px;
+    }
+}
+
+@media (max-width: 767px) {
+    .bg-img {
+        height: 620px;
+        background-position: 58% center;
+    }
+
+    .site-nav {
+        height: 70px;
+        padding-inline: 16px;
+    }
+
+    .hero-banner {
+        top: 300px;
+        padding: 10px 16px;
+    }
+
+    .hero-banner > .flx {
+        gap: 8px;
+    }
+
+    .yellow-strip {
+        height: 34px;
+        min-width: 0;
+    }
+
+    .yellow-strip img {
+        max-width: 100%;
+        height: 24px;
+        object-fit: contain;
+    }
+
+    .two img {
+        width: 100%;
+    }
+
+    .hero-banner .cultivating-text,
+    .hero-banner .connect {
+        padding-left: 0 !important;
+    }
+
+    .cultivating-text {
+        margin: 1rem 0 1.5rem;
+        font-size: clamp(0.8rem, 3.6vw, 1rem);
+    }
+
+    .btn {
+        margin: 0;
+        padding: 0.85em 1em;
+        font-size: 0.8rem;
+    }
+
+    main {
+        padding-top: 3rem !important;
+    }
+
+    .test {
+        padding-inline: 16px;
+    }
+
+    .a1-ngo {
+        align-items: center;
+        gap: 20px;
+    }
+
+    .intro-copy {
+        width: 100%;
+        margin: 2rem auto;
+        font-size: 0.95rem;
+    }
+
+    .intro-copy p {
+        width: 100%;
+    }
+
+    .ngo-services {
+        width: 90%;
+    }
+
+    .ngo-services p {
+        font-size: clamp(0.9rem, 4vw, 1.2rem);
+    }
+
+    .social {
+        gap: 2rem;
+        margin-top: 4rem;
+        padding: 2rem 16px;
+    }
+
+    .carousel {
+        grid-template-columns: minmax(0, 1fr);
+        width: min(100%, 420px);
+    }
+
+    .carousel .card:last-of-type {
+        grid-column: auto;
+        width: 100%;
+    }
+
+    .card-img > img:first-child {
+        aspect-ratio: 1.4;
+    }
+
+    .gallery {
+        width: 100%;
+        padding: 20px 12px;
+    }
+
+    .gallery .photo-frame {
+        gap: 10px;
+    }
+
+    .photo {
+        flex-basis: calc(50% - 5px);
+    }
+
+    .photo img {
+        width: 100%;
+    }
+
+    .contact-section {
+        margin-top: 2rem;
+    }
+
+    .contact-title {
+        width: 94%;
+        margin-bottom: 2rem;
+    }
+
+    .contact-title img:first-child {
+        width: 80%;
+    }
+
+    .contact-title img:last-child {
+        top: 14px;
+        width: 75%;
+        transform: translateX(-50%);
+    }
+
+    .contact-section > .flx {
+        gap: 14px;
+    }
+
+    .social-icon {
+        width: 56px;
+        height: 56px;
+    }
+
+    .stories-section {
+        padding: 24px 16px;
+    }
+
+    .story-group {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .poster {
+        max-height: 324px;
+    }
+
+    .donate-banner-bg {
+        min-height: 180px;
+    }
+
+    .donate-banner-content {
+        width: 90%;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .donate-banner-title {
+        width: min(100%, 520px);
+    }
+
+    .donate-banner-button {
+        flex-basis: auto;
+        width: min(100%, 347px);
+        min-height: 44px;
+    }
+
+    .footer {
+        padding: 1.5rem 16px 0;
+    }
+
+    .footer-nav-wrap {
+        width: 100%;
+    }
+
+    .contact {
+        gap: 12px 0;
+    }
+
+    .contact li {
+        padding: 0 10px;
+        font-size: 0.75rem;
+    }
+
+    .contact li:nth-child(3n) {
+        border-right: 0;
+    }
+
+    .footer-contact {
+        width: 100%;
+        height: auto !important;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .footer-contact .cd {
+        flex-basis: 100%;
+        padding: 12px;
+    }
+
+    .copy-rights {
+        height: auto !important;
+        padding: 1.25rem 0;
+        text-align: center;
+    }
+}
